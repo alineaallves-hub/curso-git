@@ -34,13 +34,13 @@ Repositório do curso de Git da Comunidade Dev Completo.
 - git checkout nome-da-branch
   muda para a branch escolhida
 
-- git remote add nome-do-repositório e url do github
+- git remote add origin e url da onde fica o remoto
   add um novo repositório remoto
 
-- git push nome-remoto e nome-da-branch
+- git push origin nome-da-minha-branch
   manda as alterações locais para o repositório remoto
 
-- git pull nome e nome-da-branch
+- git pull origin nome-da-minha-branch
   pega as alterações do repositório remoto e joga para nossa máquina local
 
 - git fetch
